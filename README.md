@@ -6,10 +6,11 @@
 
 #funciones
     puedes hacer cosas como:
-        suma(+)
-        resta(-)
-        multiplicacion(*)
-        duvicion(/)
+        -suma(+)
+        -resta(-)
+        -multiplicacion(*)
+        -duvicion(/)
+        -potencia
     tiene su propio menu 
     y evita las diviciones con 0
 
@@ -17,15 +18,15 @@
     Python 3 instalado en el sistema.
     
 #Ejecución
-    Descarga o clona este repositorio.
-    Abre una terminal en la carpeta del proyecto.
-    Ejecuta el siguiente comando:
-        *python calculadora.py*
+    -Descarga o clona este repositorio.
+    -Abre una terminal en la carpeta del proyecto.
+    -Ejecuta el siguiente comando:
+            *python calculadora.py*
 
     o simplemente hace esto:
-        click derecho
-        abrir con 
-        python
+        -click derecho
+        -abrir con 
+        -python
 
 #Uso
     Selecciona una operación del menú.
